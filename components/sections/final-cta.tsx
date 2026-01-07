@@ -16,11 +16,16 @@ export function FinalCTA() {
                     <Button
                         size="lg"
                         className="bg-emerald-600 px-8 hover:bg-emerald-700"
+                        asChild
                     >
-                        Book a Free 15-Minute Call
+                        <a href="https://calendly.com/aligabol2002/30min" target="_blank" rel="noopener noreferrer">
+                            Book a Free 15-Minute Call
+                        </a>
                     </Button>
-                    <Button size="lg" variant="outline">
-                        Get a Project Estimate
+                    <Button size="lg" variant="outline" asChild>
+                        <a href="mailto:aligabol2217@gmail.com">
+                            Get a Project Estimate
+                        </a>
                     </Button>
                 </div>
             </div>
